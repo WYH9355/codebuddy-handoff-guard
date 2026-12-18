@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.codebuddy/handoff/
+.codebuddy/settings.json
+.codebuddy/settings.local.json
+settings.json.bak-*
